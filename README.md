@@ -1,0 +1,1 @@
+A modern, minimalist, and fully responsive web interface inspired by a Dribbble UIUX design, built with React.js, Tailwind CSS, and Lucide React icons.
