@@ -97,13 +97,15 @@ export default function CapabilitiesSection({ onOpenModal }) {
         </div>
 
         {/* Top-Right: Angled Dashboard Preview Card */}
-        <div className="relative min-h-[290px] overflow-hidden rounded-[24px] border border-white/[0.08] bg-[#090A13] p-5 sm:p-7 lg:col-span-7">
+        <div className="relative min-h-[260px] overflow-hidden rounded-[24px] border border-white/[0.08] bg-[#090A13] p-5 sm:min-h-[310px] sm:p-6 lg:col-span-7">
           <div
             aria-hidden="true"
             className="pointer-events-none absolute -right-12 -bottom-12 h-64 w-64 rounded-full bg-[radial-gradient(circle,rgba(79,70,229,0.28),transparent_70%)] blur-2xl"
           />
-          <div className="relative mx-auto w-[112%] origin-top-left translate-y-2 -rotate-2 scale-[0.9] sm:w-[105%] sm:translate-x-4 sm:scale-[0.94]">
-            <DashboardPreview compact />
+          <div className="relative h-[220px] w-full sm:h-[260px]">
+            <div className="absolute top-1 left-0 w-[860px] origin-top-left -rotate-2 scale-[0.42] sm:left-3 sm:scale-[0.64] lg:scale-[0.62]">
+              <DashboardPreview compact />
+            </div>
           </div>
         </div>
 

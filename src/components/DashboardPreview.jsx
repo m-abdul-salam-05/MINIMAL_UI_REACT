@@ -114,7 +114,7 @@ export default function DashboardPreview({ compact = false }) {
           </span>
         </div>
 
-        <div className="order-3 flex w-full items-center gap-1 overflow-x-auto rounded-full border border-white/[0.07] bg-white/[0.03] p-1 sm:order-2 sm:w-auto">
+        <div className="no-scrollbar order-3 flex w-full items-center justify-start gap-1 overflow-x-auto rounded-full border border-white/[0.07] bg-white/[0.03] p-1 sm:order-2 sm:w-auto sm:justify-center">
           {DASHBOARD_TABS.map((tab) => {
             const isActive = activeTab === tab
             return (
@@ -261,10 +261,10 @@ export default function DashboardPreview({ compact = false }) {
                         : 'border-white/[0.04] bg-white/[0.02] hover:bg-white/[0.05]'
                     }`}
                   >
-                    <div className="flex items-center gap-2">
-                      <span className={`h-2 w-2 rounded-full ${row.color}`} />
-                      <div>
-                        <div className="text-[11px] font-medium text-white">
+                    <div className="flex min-w-0 items-center gap-2">
+                      <span className={`h-2 w-2 shrink-0 rounded-full ${row.color}`} />
+                      <div className="min-w-0">
+                        <div className="truncate text-[11px] font-medium text-white">
                           {row.label}
                         </div>
                         {isSelected && (
@@ -272,7 +272,7 @@ export default function DashboardPreview({ compact = false }) {
                         )}
                       </div>
                     </div>
-                    <div className="flex items-center gap-1 text-[11px] font-medium text-[#B8BBCF]">
+                    <div className="flex shrink-0 items-center gap-1 pl-2 text-[11px] font-medium text-[#B8BBCF]">
                       <span>{row.pct}</span>
                       <ChevronRight className="h-3 w-3 text-[#6E728A]" />
                     </div>
